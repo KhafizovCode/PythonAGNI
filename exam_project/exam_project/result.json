@@ -1,0 +1,27 @@
+{
+    "property_type_counts": {
+        "Apartment": 8,
+        "House": 6,
+        "Office": 5,
+        "Commercial": 6
+    },
+    "status_counts": {
+        "Active": 8,
+        "Completed": 15,
+        "Terminated": 2
+    },
+    "top_sales_agent": {
+        "agent_name": "Marty",
+        "sales_total": 1500000.0
+    },
+    "top_rental_client": {
+        "client_name": "Vince",
+        "rental_total": 54000.0
+    },
+    "average_sale_price_per_sqm": {
+        "Apartment": 5416.67,
+        "House": 2312.87,
+        "Office": null,
+        "Commercial": 4800.0
+    }
+}
